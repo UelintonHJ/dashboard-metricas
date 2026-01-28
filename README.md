@@ -1,73 +1,97 @@
-# React + TypeScript + Vite
+# 📊 [Dashboard de Métricas](https://dashboard-metricas-sepia.vercel.app/)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Dashboard de métricas de negócio desenvolvido com **React + TypeScript**, utilizando dados fictícios, com foco em **clareza visual, animações sutis e experiência do usuário**.
 
-Currently, two official plugins are available:
+Projeto criado com o objetivo de demonstrar habilidades em front-end moderno e construção de interfaces orientadas a produto.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objetivo do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Simular um painel de controle utilizado por times de negócio para acompanhar indicadores importantes como:
 
-## Expanding the ESLint configuration
+- Receita mensal
+- Usuários ativos
+- Taxa de conversão
+- Evolução da receita ao longo do tempo
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+O foco não está apenas no layout, mas em **como a informação é apresentada e interpretada**.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## ✨ Funcionalidades
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Cards de métricas com:
+  - Indicador de crescimento/queda
+  - Animação de entrada
+  - Destaque visual baseado no desempenho
+- Gráfico de evolução da receita mensal
+- Loading skeleton para melhor experiência durante carregamento
+- Formatação nmérica amigável (ex: 48.500)
+- Layout totalmente responsivo
+- UI limpa, com foco em leitura e hierarquia visual
+
+---
+
+## 🎨 Decisões de UI/UX
+
+- **Animações sutis** para guiar o olhar do usuário
+- **Cores semânticas** (verde/vermelho) para indicar tendência
+- **Skeleton loading** para evitar telas vazias
+- Componentes desacoplados e reutilizáveis
+- Espaçamento e tipografia pensados para leitura rápida
+
+---
+
+## 🛠 Tecnologias Utilizadas
+
+- **React**
+- **TypeScript**
+- **Vite**
+- **TailwindCSS**
+- **SVG puro** para gráficos (sem libs externas)
+
+---
+
+## 🚀 Como rodar o projeto localmente
+
+```
+# Clone o repositório
+git clone https://github.com/UelintonHJ/dashboard-metricas.git
+
+# Acesse a pasta
+cd dashboard-metricas
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+O projeto estará disponível em: 
+http://localhost:5173
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🌍 Deploy
+
+Projeto publicado na Vercel:
+🔗 https://dashboard-metricas-sepia.vercel.app/
+
+---
+
+## 🔮 Próximos Passos (ideias de evolução)
+
+* Filtro por período
+* Dark mode
+* Integração com API real
+* Testes unitários
+* Mais tipos de gráficos
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por Uelinton Janke
+Focado em front-end, UX e construçãoo de interfaces orientadas a produto.
